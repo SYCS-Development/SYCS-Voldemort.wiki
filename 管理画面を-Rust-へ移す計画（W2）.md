@@ -1,6 +1,3 @@
-> **この文書は、もとはリポジトリの `rust/apps/admin/PLAN.ja.md` でした。** 2026-12-21 に Wiki へ移しました（移す前の最後の版: [93bf6bd の `rust/apps/admin/PLAN.ja.md`](https://github.com/SYCS-Development/SYCS-Voldemort/blob/93bf6bda8c96ad4b27374b04f17daece3a76307c/rust/apps/admin/PLAN.ja.md)）。
-> Wiki は PR も CI も通りません。いまの作りと手順は、リポジトリの `docs/` が正です。
-
 # 管理画面（rust-06）を Rust へ移す計画（W2）
 
 > **この計画は終わった（2026-11-30）。** 塊 A0〜A11 は 2026-11-28〜30 に `main` へ入り（最後は A11 の #74）、
